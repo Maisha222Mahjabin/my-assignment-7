@@ -22,5 +22,3 @@
    CamelCase: Use onClick instead of onclick.
    Pass a Function: You pass the actual function as the handler, not a string.
 
-
-
