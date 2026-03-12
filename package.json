@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy:surge": "npm run build && copy dist\\index.html dist\\200.html && surge dist https://assignment-7.surge.sh",
+    "deploy:vercel": "npm run build && vercel --prod"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.1",
